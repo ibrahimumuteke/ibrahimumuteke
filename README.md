@@ -15,7 +15,7 @@ Sakarya Üniversitesi
 
 ### Hakkımda
 
-Sakarya Üniversitesi Elektrik-Elektronik Mühendisliği bölümünde 2. sınıf öğrencisiyim. Çalışmalarımı **elektronik kart (PCB) tasarımı** ve **gömülü sistemler** üzerine yoğunlaştırıyorum. Şu anda insansız hava aracı (İHA) ve savunma sanayii projeleri için elektronik kart tasarımı yapıyorum. Ayrıca lityum-iyon bataryalar için aktif hücre dengeleme üzerine hazırladığım **TÜBİTAK 2209-A** araştırma projesinin yürütücüsüyüm.
+Sakarya Üniversitesi Elektrik-Elektronik Mühendisliği bölümünde 2. sınıf öğrencisiyim. Çalışmalarımı **elektronik kart (PCB) tasarımı** ve **gömülü sistemler** üzerine yoğunlaştırıyorum. Şu anda insansız hava aracı (İHA) ve savunma sanayii projeleri için elektronik kart tasarımı yapıyorum. Ayrıca lityum-iyon bataryalar için aktif hücre dengeleme üzerine hazırladığım ve **TÜBİTAK 2209-A** programına başvurusu yapılan araştırma önerisinin yürütücüsüyüm.
 
 Teorik bilgiyi sahada çalışan donanıma dönüştürmeyi hedefliyorum. Şematik tasarım, devre simülasyonu ve mikrodenetleyici programlama alanlarında kendimi sürekli geliştiriyorum.
 
@@ -34,7 +34,7 @@ Teorik bilgiyi sahada çalışan donanıma dönüştürmeyi hedefliyorum. Şemat
 ### Projeler
 
 #### [İki Hücreli Lityum-İyon Bataryalar İçin Gerilim Tabanlı Aktif Dengeleme Yönetim Algoritması](https://github.com/ibrahimumuteke/aktif-hucre-dengeleme)
-*TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri · Proje Yürütücüsü (güç katı ve donanım tasarımı)*
+*TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri (başvuru aşamasında) · Proje Yürütücüsü (güç katı ve donanım tasarımı)*
 
 Seri bağlı Li-iyon hücreler arasındaki gerilim farkını gideren bir **aktif hücre dengeleme** sistemi geliştiriyorum. Sistem, enerjiyi yüksek gerilimli hücreden düşük gerilimli hücreye bir bobin üzerinden aktarıyor. Geliştirilen yöntem, aynı kart üzerindeki direnç tabanlı **pasif dengeleme** ile deneysel olarak karşılaştırılacak.
 
@@ -95,7 +95,7 @@ Projelerim, staj ve iş birliği fırsatları için LinkedIn üzerinden ulaşabi
 
 I am a second-year Electrical and Electronics Engineering student focusing on **power electronics**, **PCB design** and **embedded systems**. I am currently designing electronic boards for a UAV project and for defense industry projects.
 
-I am also the principal investigator of a **TÜBİTAK 2209-A** undergraduate research project: *Development and Experimental Validation of a Voltage-Based Active Balancing Algorithm for Two-Cell Lithium-Ion Batteries*. The project uses an inductor-based half-bridge buck-boost balancer driven by an STM32F103 and compares it experimentally with passive (resistive) balancing.
+I am also the principal investigator of a research proposal submitted to the **TÜBİTAK 2209-A** undergraduate program: *Development and Experimental Validation of a Voltage-Based Active Balancing Algorithm for Two-Cell Lithium-Ion Batteries*. The project uses an inductor-based half-bridge buck-boost balancer driven by an STM32F103 and compares it experimentally with passive (resistive) balancing.
 
 **Focus areas:** power electronics and battery management, schematic and PCB design, circuit simulation, microcontroller-based embedded systems, aerospace and defense electronics.
 

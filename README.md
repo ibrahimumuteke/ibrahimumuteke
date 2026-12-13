@@ -50,7 +50,7 @@ Seri bağlı Li-iyon hücreler arasındaki gerilim farkını gideren bir **aktif
 
 | Proje | Kapsam | Rolüm |
 |---|---|---|
-| **[Akıllı Güç Dağıtım Kartı (İHA)](https://github.com/ibrahimumuteke/akilli-pdb)** | 6S / 80 A İHA için yedekli aviyonik beslemeli, elektronik kill switch'li 4 katmanlı güç dağıtım kartı *(geliştirme aşamasında)* | Kişisel proje, tasarım |
+| **[Akıllı Güç Dağıtım Kartı (İHA)](https://github.com/ibrahimumuteke/akilli-pdb)** | 6S / 80 A İHA için yedekli aviyonik beslemeli, elektronik kill switch'li 6 katmanlı güç dağıtım kartı *(geliştirme aşamasında)* | Kişisel proje, tasarım |
 | **Savunma Sanayii Projesi** | Savunma sistemlerine yönelik elektronik kart geliştirme | Kart tasarımı |
 
 ---
